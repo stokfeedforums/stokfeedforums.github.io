@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Stokfeed Forums: markets, technology and business discussions with bull/bear thread reactions and tagged stock, token and currency opinions.">
+  <meta name="theme-color" content="#f4fbf1">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Stokfeed Forums">
+  <meta property="og:title" content="Stokfeed Forums | Discuss markets and business">
+  <meta property="og:description" content="Anonymous discussions about markets, companies, research and technology. No account required.">
+  <meta property="og:url" content="https://forums.stokfeed.us/">
+  <meta property="og:image" content="https://forums.stokfeed.us/assets/stokfeed-logo.png">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://forums.stokfeed.us/">
+  <link rel="preconnect" href="https://api-forums.stokfeed.us" crossorigin>
+  <title>Stokfeed Forums | Markets, Technology & Business</title>
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="theme.css">
+  <script type="module" src="app.js?v=20261210-copy-1"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to discussions</a>
+  <div class="topbar">
+    <div class="wrap topbar-inner">
+      <span>STOKFEED FORUMS</span>
+      <span class="connection-status" aria-live="polite"><span class="pulse-dot" id="status-dot"></span> <span id="api-status">Connecting to forums</span></span>
+    </div>
+  </div>
+  <header class="header">
+    <div class="wrap header-inner">
+      <a href="#feed" class="brand" aria-label="Stokfeed Forums homepage">
+        <img src="assets/stokfeed-logo.png" alt="Stokfeed" width="206" height="67">
+        <span class="subline">FORUMS</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#feed" data-nav="feed">Feed</a>
+        <a href="#boards" data-nav="boards">Boards</a>
+        <a href="#jobs" data-nav="jobs">Opportunities</a>
+      </nav>
+      <div class="header-actions">
+        <a class="main-site" href="https://stokfeed.us" target="_blank" rel="noopener">Stokfeed.us ↗</a>
+        <button id="account-button" type="button" class="btn btn-primary">＋ New thread</button>
+      </div>
+    </div>
+  </header>
+  <div class="wrap layout">
+    <aside class="sidebar" aria-label="Board navigation">
+      <button id="sidebar-toggle" class="sidebar-toggle" type="button" aria-expanded="false" aria-controls="board-sidebar">Browse all 10 boards <span aria-hidden="true">＋</span></button>
+      <div class="panel-heading"><h2>Board directory</h2><span>10</span></div>
+      <div class="directory-search"><label for="sidebar-search">SEARCH BOARDS</label><input id="sidebar-search" type="search" placeholder="Search boards…" autocomplete="off" aria-controls="board-sidebar"></div>
+      <div class="board-sidebar" id="board-sidebar"></div>
+    </aside>
+    <main class="main" id="main" tabindex="-1"><div id="view"></div></main>
+    <aside class="rightside" aria-label="Ads and forum rules">
+      <section id="ad-placement" class="side-card sponsor" aria-label="Sponsored content"><div class="eyebrow">ADVERTISEMENT</div><p class="muted">Sponsor a board for $10 a month.</p><a href="#advertise">Advertise on Stokfeed ↗</a></section>
+      <section class="side-card small-note">
+        <div class="eyebrow">FORUM RULES</div>
+        <p>No impersonation, personal information, guaranteed-return claims or undisclosed automated posts.</p>
+      </section>
+    </aside>
+  </div>
+  <footer class="footer"><div class="wrap footer-inner"><div><b>STOKFEED<span class="footer-dot">.</span></b> <small>Posts are temporary, user-generated opinions and do not constitute investment advice.</small></div><div class="footer-links"><a href="https://stokfeed.us">Stokfeed.us</a><a href="#boards">Boards</a><a href="#advertise">Advertise</a><a href="#admin">Admin</a></div></div></footer>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="modal-wrap"><div class="modal-top"><h2 id="modal-title">Account</h2><button id="modal-close" class="close" type="button" aria-label="Close">×</button></div><div id="modal-body"></div></div></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <div id="keyboard-hints" class="visually-hidden">Keyboard shortcuts: / to search, N to start an anonymous discussion.</div>
+</body>
+</html>
